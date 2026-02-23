@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact &amp; Réservations — Restaurant Royal Bujumbura</title>
+<meta name="description" content="Contactez le Restaurant Royal Bujumbura pour réserver votre table. Téléphone, WhatsApp, adresse à Rohero, Bujumbura.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" aria-label="Navigation principale">
+  <a href="index.html" class="nav-logo">Royal <span>Bujumbura</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+    <li><a href="tel:+25771234567" class="btn btn-gold" >📞&nbsp;Appeler</a></li>
+  </ul>
+  <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobile-menu" role="dialog">
+  <button type="button" class="close-btn" id="close-menu">✕</button>
+  <a href="index.html" onclick="closeMobileMenu()">Accueil</a>
+  <a href="a-propos.html" onclick="closeMobileMenu()">À Propos</a>
+  <a href="menu.html" onclick="closeMobileMenu()">Menu</a>
+  <a href="galerie.html" onclick="closeMobileMenu()">Galerie</a>
+  <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+  <a href="tel:+25771234567" class="btn btn-gold" onclick="closeMobileMenu()">📞&nbsp;Appeler</a>
+</div>
+
+<!-- PAGE BANNER -->
+<div class="page-banner">
+  <div class="page-banner-bg"></div>
+  <div class="page-banner-content">
+    <span class="section-label">Nous rejoindre</span>
+    <h1>Contact &amp; <em >Réservations</em></h1>
+    <p class="breadcrumb"><a href="index.html">Accueil</a> &nbsp;/&nbsp; Contact</p>
+  </div>
+</div>
+
+<!-- CONTACT MAIN -->
+<section id="contact-main">
+  <div class="contact-grid">
+
+    <!-- INFO -->
+    <div class="fade-in">
+      <span class="section-label">Informations</span>
+      <h2 class="section-title">Où nous<br>trouver ?</h2>
+      <div class="ornament">
+        <span></span><i>✦</i><span></span>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-item-text">
+          <strong>Adresse</strong>
+          <span>Avenue du Lac, Quartier Rohero,<br>Bujumbura, Burundi</span>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-item-text">
+          <strong>Téléphone</strong>
+          <a href="tel:+25771234567">+257&nbsp;71&nbsp;234&nbsp;567</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-item-text">
+          <strong>Email</strong>
+          <a href="mailto:info@royalbujumbura.bi">info@royalbujumbura.bi</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📱</div>
+        <div class="contact-item-text">
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/25771234567" aria-label="WhatsApp">+257&nbsp;71&nbsp;234&nbsp;567</a>
+        </div>
+      </div>
+
+      <a href="https://wa.me/25771234567?text=Bonjour%2C%20je%20souhaite%20faire%20une%20r%C3%A9servation%20au%20Restaurant%20Royal%20Bujumbura." target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="Envoyer un message WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Contacter via WhatsApp
+      </a>
+
+      <!-- Hours -->
+      <table class="hours-table">
+        <thead>
+          <tr>
+            <th scope="col">Jour</th>
+            <th scope="col">Horaires</th>
+            <th scope="col"></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Lundi – Vendredi</td><td>11h00 – 23h00</td><td class="open">Ouvert</td></tr>
+          <tr><td>Samedi</td><td>10h00 – 00h00</td><td class="open">Ouvert</td></tr>
+          <tr><td>Dimanche</td><td>10h00 – 22h00</td><td class="open">Ouvert</td></tr>
+          <tr><td colspan="2"><em>Jours fériés burundais</em></td><td class="open">Ouvert</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- FORM -->
+    <div class="contact-form-panel fade-in">
+      <h3 class="form-heading">Faites une réservation</h3>
+      <p class="form-subheading">Remplissez le formulaire ci-dessous et nous vous confirmerons dans les meilleurs délais.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nom">Votre nom *</label>
+            <input type="text" id="nom" name="nom" placeholder="Jean-Pierre Nkurunziza" required>
+            <span class="form-error" id="err-nom"></span>
+          </div>
+          <div class="form-group">
+            <label for="tel">Téléphone *</label>
+            <input type="tel" id="tel" name="tel" placeholder="+257 XX XXX XXX" required>
+            <span class="form-error" id="err-tel"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com">
+            <span class="form-error" id="err-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="personnes">Nombre de personnes *</label>
+            <select id="personnes" name="personnes" required>
+              <option value="">Choisir...</option>
+              <option>1 personne</option>
+              <option>2 personnes</option>
+              <option>3–4 personnes</option>
+              <option>5–8 personnes</option>
+              <option>9–15 personnes</option>
+              <option>Groupe +15</option>
+            </select>
+            <span class="form-error" id="err-personnes"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date souhaitée *</label>
+            <input type="date" id="date" name="date" required>
+            <span class="form-error" id="err-date"></span>
+          </div>
+          <div class="form-group">
+            <label for="heure">Heure souhaitée *</label>
+            <select id="heure" name="heure" required>
+              <option value="">Choisir l'heure...</option>
+              <option>11h00</option><option>12h00</option><option>13h00</option>
+              <option>14h00</option><option>15h00</option><option>16h00</option>
+              <option>18h00</option><option>19h00</option><option>20h00</option>
+              <option>21h00</option><option>22h00</option>
+            </select>
+            <span class="form-error" id="err-heure"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message ou demande spéciale</label>
+          <textarea id="message" name="message" placeholder="Ex : table en terrasse, occasion spéciale, allergie alimentaire..."></textarea>
+          <span class="form-error" id="err-message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-crimson form-submit">
+          ✦ Envoyer la réservation
+        </button>
+      </form>
+      <div id="form-msg" role="alert" aria-live="polite"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- QUICK ACTIONS -->
+<section id="quick-actions">
+  <div class="qa-inner fade-in">
+    <h2>Besoin de nous joindre rapidement ?</h2>
+    <p>Plusieurs façons de nous contacter selon vos préférences</p>
+    <div class="qa-actions">
+      <a href="tel:+25771234567" class="btn btn-gold">📞&nbsp;Appeler&nbsp;maintenant</a>
+      <a href="https://wa.me/25771234567" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+      <a href="mailto:info@royalbujumbura.bi" class="btn btn-transparent-outline">✉️ Envoyer un email</a>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section id="map-section" aria-label="Carte — Restaurant Royal Bujumbura">
+  <div class="map-wrap">
+    <div class="map-label">📍 Rohero, Bujumbura</div>
+    <!-- OpenStreetMap embed centered on Bujumbura, Rohero area -->
+    <iframe
+      title="Localisation Restaurant Royal Bujumbura"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=29.347%2C-3.390%2C29.375%2C-3.370&amp;layer=mapnik&amp;marker=-3.380%2C29.360"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="text-center fade-in">
+    <span class="section-label">Questions fréquentes</span>
+    <h2 class="section-title">Tout ce que vous souhaitez savoir</h2>
+    <div class="ornament"><span></span><i>✦</i><span></span></div>
+  </div>
+  <div class="faq-inner">
+
+    <div class="faq-item fade-in">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Faut-il réserver à l'avance ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Pour les groupes de 5 personnes et plus, nous recommandons vivement une réservation 48h à l'avance. Pour les couples et petits groupes, vous pouvez aussi venir directement — nous faisons notre maximum pour vous accueillir.</p>
+      </div>
+    </div>
+
+    <div class="faq-item fade-in">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Proposez-vous des menus pour les événements privés ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Oui ! Nous organisons des repas privés, anniversaires, dîners d'affaires et mariages. Contactez-nous par téléphone ou WhatsApp pour discuter de votre projet et obtenir un devis personnalisé.</p>
+      </div>
+    </div>
+
+    <div class="faq-item fade-in">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Y a-t-il un parking disponible ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Oui, nous disposons d'un parking privé sécurisé pouvant accueillir une vingtaine de véhicules. L'accès est gratuit pour tous nos clients.</p>
+      </div>
+    </div>
+
+    <div class="faq-item fade-in">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Quels modes de paiement acceptez-vous ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Nous acceptons le paiement en espèces (BIF et USD), par virement bancaire, et par Mobile Money (Lumicash, EcoCash). Les cartes de crédit internationales ne sont pas encore disponibles.</p>
+      </div>
+    </div>
+
+    <div class="faq-item fade-in">
+      <button type="button" class="faq-question" aria-expanded="false">
+        Proposez-vous des plats à emporter ou une livraison ?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Nous proposons les plats à emporter (takeaway) sur commande préalable. Pour la livraison à domicile dans le quartier Rohero et les environs, contactez-nous directement via WhatsApp.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Restaurant <span>Royal</span> Bujumbura</div>
+  <p class="footer-tagline">Le goût authentique au cœur de Bujumbura</p>
+  <nav class="footer-nav" aria-label="Navigation du pied de page">
+    <a href="index.html">Accueil</a><a href="a-propos.html">À Propos</a><a href="menu.html">Menu</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="social-links">
+    <a href="#" class="social-link" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+    <a href="#" class="social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    <a href="https://wa.me/25771234567" class="social-link" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  </div>
+  <div class="footer-divider"></div>
+  <p class="footer-copy">© 2025 Restaurant Royal Bujumbura. Tous droits réservés. · Rohero, Bujumbura, Burundi</p>
+</footer>
+
+<script>
+// Mobile menu
+const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobile-menu'),closeBtn=document.getElementById('close-menu');
+function openMobileMenu(){mobileMenu.classList.add('open');document.body.style.overflow='hidden'}
+function closeMobileMenu(){mobileMenu.classList.remove('open');document.body.style.overflow=''}
+hamburger.addEventListener('click',openMobileMenu);
+closeBtn.addEventListener('click',closeMobileMenu);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobileMenu()});
+
+// Set min date for date input to today
+const dateInput=document.getElementById('date');
+if(dateInput){const today=new Date().toISOString().split('T')[0];dateInput.min=today}
+
+// Highlight today's row in hours table
+const days=['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+const today=new Date().getDay();
+// Map: 1-5=row0, 6=row1, 0=row2
+const rows=document.querySelectorAll('.hours-table tbody tr');
+if(today>=1&&today<=5&&rows[0])rows[0].classList.add('hours-today');
+if(today===6&&rows[1])rows[1].classList.add('hours-today');
+if(today===0&&rows[2])rows[2].classList.add('hours-today');
+
+// Form handler
+document.getElementById('contact-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  const nom=document.getElementById('nom').value.trim();
+  const tel=document.getElementById('tel').value.trim();
+  const personnes=document.getElementById('personnes').value;
+  const date=document.getElementById('date').value;
+  const heure=document.getElementById('heure').value;
+  const msg=document.getElementById('form-msg');
+
+  if(!nom||!tel||!personnes||!date||!heure){
+    msg.className='msg-error';
+    msg.textContent='⚠️ Veuillez remplir tous les champs obligatoires (marqués d\'un *).';
+    msg.style.display='block';
+    msg.scrollIntoView({behavior:'smooth',block:'nearest'});
+    return;
+  }
+
+  msg.className='msg-success';
+  msg.innerHTML='✅ Merci <strong>'+nom+'</strong> ! Votre réservation pour <strong>'+personnes+'</strong> le <strong>'+new Date(date).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})+'</strong> à <strong>'+heure+'</strong> a bien été envoyée. Nous vous confirmons par téléphone ou WhatsApp.';
+  msg.style.display='block';
+  this.reset();
+  msg.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.closest('.faq-item');
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    document.querySelectorAll('.faq-question').forEach(b=>b.setAttribute('aria-expanded','false'));
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+});
+
+// Fade-in
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(i%2)*.12+'s';e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+<script src="script.js"></script>
+</body>
+</html>

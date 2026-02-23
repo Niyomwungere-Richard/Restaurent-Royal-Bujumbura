@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>À Propos — Restaurant Royal Bujumbura</title>
+<meta name="description" content="L'histoire du Restaurant Royal Bujumbura, notre équipe et nos valeurs culinaires depuis plus de 10 ans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* ====== PAGE SPECIFIC - A-PROPOS ====== */
+.btn-outline-dark{background:transparent;color:var(--crimson);border:2px solid var(--crimson)}
+.btn-outline-dark:hover{background:var(--crimson);color:var(--white);transform:translateY(-2px)}
+
+/* ====== STORY SECTION ====== */
+#story{padding:var(--section-pad);background:var(--white)}
+.story-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:3.5rem;align-items:center}
+@media(min-width:768px){.story-inner{grid-template-columns:1fr 1fr}}
+.story-img{position:relative}
+.story-img img{width:100%;height:440px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow);position:relative;z-index:1}
+.story-img::before{content:'';position:absolute;top:-14px;left:-14px;right:14px;bottom:14px;border:2px solid var(--gold);border-radius:var(--radius)}
+.story-text p{color:var(--gray);margin-bottom:1.1rem;font-size:1rem}
+.story-text .section-title{margin-bottom:1rem}
+
+/* ====== TIMELINE ====== */
+#timeline{padding:var(--section-pad);background:var(--off-white)}
+.timeline-inner{max-width:800px;margin:0 auto}
+.timeline{position:relative;padding-top:1rem}
+.timeline::before{content:'';position:absolute;left:24px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--gold),transparent)}
+@media(min-width:600px){
+  .timeline::before{left:50%;transform:translateX(-50%)}
+}
+.timeline-item{display:flex;gap:1.5rem;margin-bottom:2.5rem;position:relative}
+@media(min-width:600px){
+  .timeline-item{width:48%;margin-left:0}
+  .timeline-item:nth-child(even){margin-left:52%}
+}
+.timeline-dot{width:48px;height:48px;flex-shrink:0;background:var(--crimson);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:1.1rem;font-weight:700;box-shadow:0 0 0 4px rgba(139,0,0,.2);font-family:var(--font-display)}
+.timeline-content{background:var(--white);border:1px solid var(--light-gray);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm)}
+.timeline-year{font-size:.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:.3rem}
+.timeline-title{font-family:var(--font-display);font-size:1.1rem;color:var(--charcoal);margin-bottom:.4rem}
+.timeline-desc{font-size:.85rem;color:var(--gray);line-height:1.55}
+
+/* ====== VALUES ====== */
+#values{padding:var(--section-pad);background:var(--crimson-dark);position:relative;overflow:hidden}
+#values::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.02'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/svg%3E") repeat}
+.values-grid{display:grid;grid-template-columns:1fr;gap:2rem;max-width:1100px;margin:0 auto;position:relative}
+@media(min-width:600px){.values-grid{grid-template-columns:repeat(3,1fr)}}
+.value-card{text-align:center;padding:2.5rem 1.5rem;background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);border-radius:var(--radius);transition:transform var(--transition),border-color var(--transition)}
+.value-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.5)}
+.value-icon{font-size:2.5rem;margin-bottom:1rem}
+.value-title{font-family:var(--font-display);font-size:1.3rem;color:var(--white);margin-bottom:.6rem}
+.value-desc{font-size:.88rem;color:rgba(255,255,255,.6);line-height:1.6}
+
+/* ====== TEAM ====== */
+#team{padding:var(--section-pad);background:var(--white)}
+.team-grid{display:grid;grid-template-columns:1fr;gap:2rem;max-width:1100px;margin:0 auto}
+@media(min-width:600px){.team-grid{grid-template-columns:repeat(3,1fr)}}
+.team-card{text-align:center;background:var(--off-white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform var(--transition),box-shadow var(--transition)}
+.team-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.team-img-wrap{overflow:hidden}
+.team-img{width:100%;height:260px;object-fit:cover;object-position:top;transition:transform .6s ease}
+.team-card:hover .team-img{transform:scale(1.05)}
+.team-body{padding:1.5rem}
+.team-name{font-family:var(--font-display);font-size:1.2rem;color:var(--charcoal);margin-bottom:.2rem}
+.team-role{font-size:.72rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+.team-bio{font-size:.83rem;color:var(--gray);line-height:1.55}
+
+/* ====== CTA ====== */
+#cta-propos{padding:4.5rem 1.25rem;background:var(--crimson);text-align:center;position:relative;overflow:hidden}
+#cta-propos::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=50') center/cover;opacity:.1}
+#cta-propos .inner{position:relative;z-index:1;max-width:650px;margin:0 auto}
+#cta-propos h2{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,2.6rem);color:var(--white);margin-bottom:.8rem}
+#cta-propos p{color:rgba(255,255,255,.8);margin-bottom:2rem;font-style:italic}
+.cta-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+
+/* ====== FOOTER ====== */
+footer{background:var(--crimson-dark);color:rgba(255,255,255,.75);text-align:center;padding:3rem 1.25rem}
+.footer-logo{font-family:var(--font-display);font-size:1.5rem;color:var(--white);margin-bottom:.3rem}
+.footer-logo span{color:var(--gold)}
+.footer-tagline{font-size:.8rem;font-style:italic;margin-bottom:1.8rem;color:rgba(255,255,255,.5)}
+.social-links{display:flex;justify-content:center;gap:1rem;margin-bottom:1.8rem}
+.social-link{width:40px;height:40px;border:1px solid rgba(201,168,76,.35);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.7);transition:all var(--transition)}
+.social-link:hover{background:var(--gold);border-color:var(--gold);color:var(--charcoal);transform:translateY(-3px)}
+.footer-divider{width:60px;height:1px;background:rgba(201,168,76,.35);margin:0 auto 1.4rem}
+.footer-copy{font-size:.78rem;color:rgba(255,255,255,.4)}
+.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.8rem;margin-bottom:1.5rem}
+.footer-nav a{color:rgba(255,255,255,.55);font-size:.75rem;letter-spacing:1px;text-transform:uppercase;transition:color var(--transition)}
+.footer-nav a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" aria-label="Navigation principale">
+  <a href="index.html" class="nav-logo">Royal <span>Bujumbura</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html" class="active">À Propos</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galerie.html">Galerie</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="tel:+25771234567" class="btn btn-gold">📞&nbsp;Appeler</a></li>
+  </ul>
+  <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobile-menu" role="dialog">
+  <button type="button" class="close-btn" id="close-menu">✕</button>
+  <a href="index.html" onclick="closeMobileMenu()">Accueil</a>
+  <a href="a-propos.html" onclick="closeMobileMenu()">À Propos</a>
+  <a href="menu.html" onclick="closeMobileMenu()">Menu</a>
+  <a href="galerie.html" onclick="closeMobileMenu()">Galerie</a>
+  <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+  <a href="tel:+25771234567" class="btn btn-gold" onclick="closeMobileMenu()">📞&nbsp;Appeler</a>
+</div>
+
+<!-- PAGE BANNER -->
+<div class="page-banner">
+  <div class="page-banner-bg"></div>
+  <div class="page-banner-content">
+    <span class="section-label">Qui sommes-nous</span>
+    <h1>Notre Histoire &amp;&nbsp;<em>Notre Passion</em></h1>
+    <p class="breadcrumb"><a href="index.html">Accueil</a> &nbsp;/&nbsp; À Propos</p>
+  </div>
+</div>
+
+<!-- STORY -->
+<section id="story">
+  <div class="story-inner">
+    <div class="story-img fade-in">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80" alt="Cuisine du Restaurant Royal" loading="lazy">
+    </div>
+    <div class="story-text fade-in">
+      <span class="section-label">Notre histoire</span>
+      <h2 class="section-title">Née d'une passion pour<br>la cuisine authentique</h2>
+      <div class="ornament">
+        <span></span><i>✦</i><span></span>
+      </div>
+      <p>Fondé en 2014 au cœur du quartier Rohero, le <strong>Restaurant Royal Bujumbura</strong> est né du rêve d'un chef passionné de partager les saveurs authentiques du Burundi avec le monde entier. Ce qui a commencé comme un petit établissement familial est devenu l'une des adresses incontournables de la capitale.</p>
+      <p>Notre cuisine puise ses racines dans les traditions culinaires burundaises tout en s'ouvrant aux influences modernes. Nous sélectionnons chaque matin les meilleurs ingrédients auprès des producteurs locaux et des pêcheurs du lac Tanganyika.</p>
+      <p>Depuis plus de dix ans, nous accueillons familles, hommes d'affaires et voyageurs dans notre cadre chaleureux, créant des souvenirs gustatifs inoubliables autour d'une table royale.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="text-center fade-in">
+    <span class="section-label">Notre parcours</span>
+    <h2 class="section-title">Les grandes étapes</h2>
+    <div class="ornament"><span></span><i>✦</i><span></span></div>
+  </div>
+  <div class="timeline-inner">
+    <div class="timeline">
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot">14</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2014</div>
+          <h4 class="timeline-title">Ouverture du restaurant</h4>
+          <p class="timeline-desc">Lancement de Royal Bujumbura avec une équipe de 5 personnes et un menu de 12 plats traditionnels.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot">16</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2016</div>
+          <h4 class="timeline-title">Première distinction locale</h4>
+          <p class="timeline-desc">Reconnu parmi les 5 meilleurs restaurants de Bujumbura par le magazine gastronomique <em>Saveurs d'Afrique</em>.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot">18</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2018</div>
+          <h4 class="timeline-title">Agrandissement &amp;&nbsp;nouvelle terrasse</h4>
+          <p class="timeline-desc">Ouverture d'une terrasse panoramique et extension de la salle principale, portant la capacité à 120 couverts.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot">21</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2021</div>
+          <h4 class="timeline-title">Menu fusion lac-montagne</h4>
+          <p class="timeline-desc">Introduction de notre signature "Cuisine Lac-Montagne", mariant poissons du lac Tanganyika et épices des montagnes du nord.</p>
+        </div>
+      </div>
+      <div class="timeline-item fade-in">
+        <div class="timeline-dot">25</div>
+        <div class="timeline-content">
+          <div class="timeline-year">2025</div>
+          <h4 class="timeline-title">Aujourd'hui</h4>
+          <p class="timeline-desc">Plus de 500 familles satisfaites chaque mois. Nous continuons à grandir tout en gardant l'âme d'un restaurant familial authentique.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section id="values">
+  <div class="text-center fade-in">
+    <span class="section-label">Ce qui nous guide</span>
+    <h2 class="section-title light">Nos Valeurs</h2>
+    <div class="ornament"><span></span><i>✦</i><span></span></div>
+  </div>
+  <div class="values-grid">
+    <div class="value-card fade-in">
+      <div class="value-icon">🌿</div>
+      <h3 class="value-title">Fraîcheur</h3>
+      <p class="value-desc">Tous nos ingrédients sont sélectionnés chaque matin auprès des producteurs locaux et des pêcheurs du lac Tanganyika.</p>
+    </div>
+    <div class="value-card fade-in">
+      <div class="value-icon">👨‍🍳</div>
+      <h3 class="value-title">Authenticité</h3>
+      <p class="value-desc">Nous préservons les recettes traditionnelles burundaises transmises de génération en génération, revisitées avec élégance.</p>
+    </div>
+    <div class="value-card fade-in">
+      <div class="value-icon">❤️</div>
+      <h3 class="value-title">Hospitalité</h3>
+      <p class="value-desc">Chaque client est accueilli comme un membre de la famille royale. Notre service chaleureux est au cœur de notre identité.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="text-center fade-in">
+    <span class="section-label">Ceux qui font la magie</span>
+    <h2 class="section-title">Notre Équipe</h2>
+    <div class="ornament"><span></span><i>✦</i><span></span></div>
+  </div>
+  <div class="team-grid">
+    <div class="team-card fade-in">
+      <div class="team-img-wrap">
+        <img class="team-img" src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=500&q=80" alt="Chef cuisinier" loading="lazy">
+      </div>
+      <div class="team-body">
+        <h3 class="team-name">Jean-Baptiste Ntakarutimana</h3>
+        <div class="team-role">Chef Cuisinier Principal</div>
+        <p class="team-bio">Formé à Nairobi et Kigali, Jean-Baptiste apporte 18 ans d'expérience en cuisine africaine contemporaine. Sa spécialité : les poissons du lac préparés selon des méthodes ancestrales.</p>
+      </div>
+    </div>
+    <div class="team-card fade-in">
+      <div class="team-img-wrap">
+        <img class="team-img" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80" alt="Responsable de salle" loading="lazy">
+      </div>
+      <div class="team-body">
+        <h3 class="team-name">Clarisse Hakizimana</h3>
+        <div class="team-role">Directrice de Salle</div>
+        <p class="team-bio">Avec sa formation en hôtellerie et son sens inné de l'accueil, Clarisse s'assure que chaque client vit une expérience exceptionnelle du début à la fin.</p>
+      </div>
+    </div>
+    <div class="team-card fade-in">
+      <div class="team-img-wrap">
+        <img class="team-img" src="https://images.unsplash.com/photo-1474552226712-ac0f0961a954?w=500&q=80" alt="Chef pâtissier" loading="lazy">
+      </div>
+      <div class="team-body">
+        <h3 class="team-name">Patrice Niyonzima</h3>
+        <div class="team-role">Chef Pâtissier &amp;&nbsp;Barman</div>
+        <p class="team-bio">Artiste des saveurs sucrées et maître des jus naturels, Patrice crée des desserts et des boissons qui reflètent la richesse fruitière du Burundi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta-propos">
+  <div class="inner fade-in">
+    <h2>Venez nous rendre visite</h2>
+    <p>Réservez votre table et vivez l'expérience Royal Bujumbura</p>
+    <div class="cta-actions">
+      <a href="contact.html" class="btn btn-gold">Réserver une table</a>
+      <a href="menu.html" class="btn btn-outline">Voir le menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Restaurant <span>Royal</span> Bujumbura</div>
+  <p class="footer-tagline">Le goût authentique au cœur de Bujumbura</p>
+  <nav class="footer-nav" aria-label="Navigation du pied de page">
+    <a href="index.html">Accueil</a>
+    <a href="a-propos.html">À Propos</a>
+    <a href="menu.html">Menu</a>
+    <a href="galerie.html">Galerie</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="social-links">
+    <a href="#" class="social-link" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+    <a href="#" class="social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    <a href="https://wa.me/25771234567" class="social-link" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  </div>
+  <div class="footer-divider"></div>
+  <p class="footer-copy">© 2025 Restaurant Royal Bujumbura. Tous droits réservés.</p>
+</footer>
+
+<script>
+const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobile-menu'),closeBtn=document.getElementById('close-menu');
+function openMobileMenu(){mobileMenu.classList.add('open');document.body.style.overflow='hidden'}
+function closeMobileMenu(){mobileMenu.classList.remove('open');document.body.style.overflow=''}
+hamburger.addEventListener('click',openMobileMenu);
+closeBtn.addEventListener('click',closeMobileMenu);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobileMenu()});
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(i%3)*.12+'s';e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+<script src="script.js"></script>
+</body>
+</html>

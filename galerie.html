@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Galerie — Restaurant Royal Bujumbura</title>
+<meta name="description" content="Découvrez la galerie photos du Restaurant Royal Bujumbura : plats, ambiance, équipe et moments inoubliables.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" aria-label="Navigation principale">
+  <a href="index.html" class="nav-logo">Royal <span>Bujumbura</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galerie.html" class="active">Galerie</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="tel:+25771234567" class="btn btn-gold">📞&nbsp;Appeler</a></li>
+  </ul>
+  <button type="button" class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div id="mobile-menu" role="dialog">
+  <button type="button" class="close-btn" id="close-menu">✕</button>
+  <a href="index.html" onclick="closeMobileMenu()">Accueil</a>
+  <a href="a-propos.html" onclick="closeMobileMenu()">À Propos</a>
+  <a href="menu.html" onclick="closeMobileMenu()">Menu</a>
+  <a href="galerie.html" onclick="closeMobileMenu()">Galerie</a>
+  <a href="contact.html" onclick="closeMobileMenu()">Contact</a>
+  <a href="tel:+25771234567" class="btn btn-gold" onclick="closeMobileMenu()">📞&nbsp;Appeler</a>
+</div>
+
+<!-- PAGE BANNER -->
+<div class="page-banner">
+  <div class="page-banner-bg"></div>
+  <div class="page-banner-content">
+    <span class="section-label">Nos plus beaux moments</span>
+    <h1>Galerie <em>Photos</em></h1>
+    <p class="breadcrumb"><a href="index.html">Accueil</a> &nbsp;/&nbsp; Galerie</p>
+  </div>
+</div>
+
+<!-- FILTER -->
+<nav id="gallery-filter" aria-label="Filtrer la galerie">
+  <div class="filter-inner">
+    <button type="button" class="filter-btn active" data-filter="all">✦ Tous</button>
+    <button type="button" class="filter-btn" data-filter="plats">🍽 Plats</button>
+    <button type="button" class="filter-btn" data-filter="ambiance">🕯 Ambiance</button>
+    <button type="button" class="filter-btn" data-filter="boissons">🥤 Boissons</button>
+    <button type="button" class="filter-btn" data-filter="desserts">🍮 Desserts</button>
+  </div>
+</nav>
+
+<!-- GALLERY MASONRY -->
+<section id="gallery-main">
+  <div class="gallery-inner">
+    <div class="masonry" id="masonry">
+
+      <div class="masonry-item fade-in" data-category="plats" data-caption="Plat du Chef — Mukeke Royal du Lac Tanganyika">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Plat gastronomique" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Plats</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="ambiance" data-caption="Notre salle principale — élégance et chaleur africaine">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Salle du restaurant" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Ambiance</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="plats" data-caption="Brochettes Royales grillées au feu de bois">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80" alt="Brochettes" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Plats</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="boissons" data-caption="Cocktail Passion-Gingembre — Signature Royal">
+        <img src="https://images.unsplash.com/photo-1465188162913-8fb5709d6d57?w=600&q=80" alt="Cocktail" loading="lazy">
+        <div class="masonry-item-overlay">
+          <div class="overlay-icon">🔍</div>
+          <div class="overlay-label">Boissons</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="desserts" data-caption="Mousse à la Mangue — dessert signature">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=80" alt="Dessert mangue" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Desserts</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="plats" data-caption="Salade Royale aux légumes frais du marché">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Salade" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Plats</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="ambiance" data-caption="Dressage de table pour un repas d'exception">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Ambiance restaurant" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Ambiance</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="plats" data-caption="Poisson du Lac — fraîcheur garantie chaque matin">
+        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Poisson" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Plats</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="desserts" data-caption="Fondant au chocolat noir, cœur coulant caramel">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Dessert chocolat" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Desserts</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="boissons" data-caption="Café du Burundi — Arabica des collines de Kayanza">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Café" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Boissons</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="plats" data-caption="Riz Spécial Maison aux légumes de saison">
+        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=80" alt="Riz spécial" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Plats</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="ambiance" data-caption="Notre terrasse en soirée — sous les étoiles de Bujumbura">
+        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?w=600&q=80" alt="Terrasse soir" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Ambiance</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="boissons" data-caption="Jus de Mangue — 100% naturel, sans sucre ajouté">
+        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600&q=80" alt="Jus naturel" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Boissons</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="desserts" data-caption="Salade de Fruits Tropicaux du Burundi">
+        <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=600&q=80" alt="Fruits tropicaux" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Desserts</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="plats" data-caption="Plateau Découverte — le meilleur du menu en un plat">
+        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600&q=80" alt="Plateau" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Plats</div></div>
+      </div>
+
+      <div class="masonry-item fade-in" data-category="ambiance" data-caption="L'entrée du Restaurant Royal Bujumbura — Rohero">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80" alt="Entrée restaurant" loading="lazy">
+        <div class="masonry-item-overlay"><div class="overlay-icon">🔍</div><div class="overlay-label">Ambiance</div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div id="gallery-stats">
+  <div class="stats-inner">
+    <div class="stat-block fade-in"><span class="num">50+</span><span class="label">Plats au menu</span></div>
+    <div class="stat-block fade-in"><span class="num">10</span><span class="label">Années d'expérience</span></div>
+    <div class="stat-block fade-in"><span class="num">500+</span><span class="label">Clients / mois</span></div>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Agrandissement photo">
+  <div class="lb-inner">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Fermer">✕</button>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Précédent">‹</button>
+    <img id="lb-img" src="#" alt="Photo agrandie">
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Suivant">›</button>
+    <p class="lb-caption" id="lb-caption"></p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Restaurant <span>Royal</span> Bujumbura</div>
+  <p class="footer-tagline">Le goût authentique au cœur de Bujumbura</p>
+  <nav class="footer-nav" aria-label="Navigation du pied de page">
+    <a href="index.html">Accueil</a><a href="a-propos.html">À Propos</a><a href="menu.html">Menu</a><a href="galerie.html">Galerie</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="social-links">
+    <a href="#" class="social-link" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+    <a href="#" class="social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+    <a href="https://wa.me/25771234567" class="social-link" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+  </div>
+  <div class="footer-divider"></div>
+  <p class="footer-copy">© 2025 Restaurant Royal Bujumbura. Tous droits réservés.</p>
+</footer>
+
+<script>
+// Mobile menu
+const hamburger=document.getElementById('hamburger'),mobileMenu=document.getElementById('mobile-menu'),closeBtn=document.getElementById('close-menu');
+function openMobileMenu(){mobileMenu.classList.add('open');document.body.style.overflow='hidden'}
+function closeMobileMenu(){mobileMenu.classList.remove('open');document.body.style.overflow=''}
+hamburger.addEventListener('click',openMobileMenu);
+closeBtn.addEventListener('click',closeMobileMenu);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMobileMenu();closeLightbox()}});
+
+// Filter
+const filterBtns=document.querySelectorAll('.filter-btn');
+const items=document.querySelectorAll('.masonry-item');
+filterBtns.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    filterBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter=btn.dataset.filter;
+    items.forEach(item=>{
+      if(filter==='all'||item.dataset.category===filter){
+        item.classList.remove('hidden');
+      } else {
+        item.classList.add('hidden');
+      }
+    });
+  });
+});
+
+// Lightbox
+const lightbox=document.getElementById('lightbox');
+const lbImg=document.getElementById('lb-img');
+const lbCaption=document.getElementById('lb-caption');
+let currentIndex=0;
+let visibleItems=[];
+
+function getVisible(){return [...items].filter(i=>!i.classList.contains('hidden'))}
+
+function openLightbox(item){
+  visibleItems=getVisible();
+  currentIndex=visibleItems.indexOf(item);
+  showLightbox(currentIndex);
+  lightbox.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function showLightbox(idx){
+  const item=visibleItems[idx];
+  lbImg.src=item.querySelector('img').src;
+  lbCaption.textContent=item.dataset.caption||'';
+}
+function closeLightbox(){
+  lightbox.classList.remove('open');
+  document.body.style.overflow='';
+}
+
+items.forEach(item=>{
+  item.addEventListener('click',()=>openLightbox(item));
+});
+document.getElementById('lb-close').addEventListener('click',closeLightbox);
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});
+document.getElementById('lb-prev').addEventListener('click',e=>{
+  e.stopPropagation();
+  currentIndex=(currentIndex-1+visibleItems.length)%visibleItems.length;
+  showLightbox(currentIndex);
+});
+document.getElementById('lb-next').addEventListener('click',e=>{
+  e.stopPropagation();
+  currentIndex=(currentIndex+1)%visibleItems.length;
+  showLightbox(currentIndex);
+});
+document.addEventListener('keydown',e=>{
+  if(!lightbox.classList.contains('open'))return;
+  if(e.key==='ArrowLeft'){currentIndex=(currentIndex-1+visibleItems.length)%visibleItems.length;showLightbox(currentIndex)}
+  if(e.key==='ArrowRight'){currentIndex=(currentIndex+1)%visibleItems.length;showLightbox(currentIndex)}
+});
+
+// Fade-in
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(i%4)*.08+'s';e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.05});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+
+// End of inline script - rest is handled by script.js
+</script>
+<script src="script.js"></script>
+</body>
+</html>
